@@ -1,0 +1,88 @@
+{
+  "patients": {
+    "rows": 495,
+    "columns": [
+      "patient_key",
+      "gender",
+      "city",
+      "blood_group",
+      "_source_file",
+      "dq_warnings",
+      "age",
+      "age_group",
+      "insurance_key",
+      "phone_masked",
+      "email_masked",
+      "birth_year"
+    ],
+    "fingerprint": "361ed2a2d7a0d72ba4fe99a0b992af7d454ff8a5b7349fcfa64f403e9759cb29",
+    "gender": {
+      "F": 255,
+      "M": 240
+    },
+    "age_group": {
+      "0-17": 83,
+      "18-39": 142,
+      "40-59": 115,
+      "60+": 155
+    }
+  },
+  "appointments": {
+    "rows": 1461,
+    "columns": [
+      "patient_key",
+      "appointment_id",
+      "scheduled_at",
+      "status",
+      "doctor_doctor_id",
+      "doctor_name",
+      "doctor_department",
+      "vitals_bp_systolic",
+      "vitals_bp_diastolic",
+      "vitals_pulse",
+      "_source_file",
+      "dq_warnings",
+      "bp_category"
+    ],
+    "fingerprint": "42d82f0441155ec072d447d769193eb4adaa839dde3bef9abac00cd27ed2d347",
+    "bp_category": {
+      "Elevated": 39,
+      "High": 697,
+      "Normal": 87,
+      "none": 638
+    }
+  },
+  "lab_results": {
+    "rows": 1931,
+    "columns": [
+      "patient_key",
+      "result_id",
+      "test_name",
+      "value",
+      "unit",
+      "ref_low",
+      "ref_high",
+      "collected_on",
+      "_source_file",
+      "result_flag"
+    ],
+    "fingerprint": "b44def2261530dc2e8df8494d94d3b8a6614a41abad97a1e423273b2e352f29c",
+    "result_flag": {
+      "HIGH": 1046,
+      "LOW": 238,
+      "NORMAL": 647
+    }
+  },
+  "notes": {
+    "rows": 292,
+    "columns": [
+      "patient_key",
+      "note_id",
+      "note_date",
+      "note_text",
+      "_source_file"
+    ],
+    "fingerprint": "dae3c9bc02e0a86ce4ecda0165470e8dd83068c1aee4148fab3ea7080b7728a4",
+    "redacted_notes": 250
+  }
+}

@@ -21,7 +21,8 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
+# domain = word parts joined by dots, so a full stop ending a sentence is NOT swallowed into the email
+EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 PHONE_RE = re.compile(r"\+91\d{10}|\b0\d{10}\b|\b\d{10}\b")
 
 NAME_HINTS = {
