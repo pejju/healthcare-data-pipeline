@@ -47,7 +47,7 @@ def messy_date(d):
 def generate_patients(n=500):
     rows = []
     for i in range(1, n + 1):
-        dob = fake.date_of_birth(minimum_age=1, maximum_age=90)
+        dob = fake.date_between(start_date=date(1935, 1, 1), end_date=date(2024, 12, 31))   # fixed range, not "age from today"
         rows.append({
             "patient_id": f"P{i:04d}",                    # P0001, P0002, ...
             "full_name": fake.name(),
