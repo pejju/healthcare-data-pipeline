@@ -1,0 +1,899 @@
+NOTE 0001 | patient P0173 | 2025-10-02
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0002 | patient P0149 | 2025-12-22
+Patient Kritika Rau reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +911779717751.
+---
+NOTE 0003 | patient P0056 | 2025-03-03
+Patient complains of persistent headaches. Referred to Neurology. Family contact 00542357332.
+---
+NOTE 0004 | patient P0324 | 2025-02-05
+Follow-up call scheduled with Eshana Bajaj on 0225999966 to discuss lab results.
+---
+NOTE 0005 | patient P0310 | 2025-08-28
+Arin Walia requested a copy of the prescription. Sent to vasaunnati@example.com. No further concerns.
+---
+NOTE 0006 | patient P0178 | 2025-09-28
+Yadavi Palan came in for a routine check-up. Vitals normal. Results will be emailed to nandajanaki@example.net.
+---
+NOTE 0007 | patient P0474 | 2025-08-03
+Patient Parth Chad reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 1227645793.
+---
+NOTE 0008 | patient P0005 | 2025-01-20
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0009 | patient P0478 | 2025-04-08
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0010 | patient P0218 | 2025-01-31
+Yoshita Chaudry came in for a routine check-up. Vitals normal. Results will be emailed to mukhopadhyayhamsini@example.net.
+---
+NOTE 0011 | patient P0439 | 2025-07-23
+Abha Mangat came in for a routine check-up. Vitals normal. Results will be emailed to sudikshaaurora@example.org.
+---
+NOTE 0012 | patient P0061 | 2025-12-28
+Ekansh Vora came in for a routine check-up. Vitals normal. Results will be emailed to parikhekansh@example.com.
+---
+NOTE 0013 | patient P0078 | 2025-04-10
+Follow-up call scheduled with Bhavna Nagi on 00193802620 to discuss lab results.
+---
+NOTE 0014 | patient P0093 | 2025-06-25
+Patient complains of persistent headaches. Referred to Neurology. Family contact 6856218501.
+---
+NOTE 0015 | patient P0220 | 2025-02-27
+Patient complains of persistent headaches. Referred to Neurology. Family contact +911715772459.
+---
+NOTE 0016 | patient P0356 | 2025-04-24
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0017 | patient P0243 | 2025-02-25
+Follow-up call scheduled with Arya Atwal on 6335693929 to discuss lab results.
+---
+NOTE 0018 | patient P0206 | 2025-11-30
+Peter Sarna came in for a routine check-up. Vitals normal. Results will be emailed to hyadav@example.net.
+---
+NOTE 0019 | patient P0392 | 2025-06-19
+Follow-up call scheduled with Nicholas Sarin on 04649111109 to discuss lab results.
+---
+NOTE 0020 | patient P0314 | 2025-04-19
+Patient Jonathan Upadhyay reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 05679723200.
+---
+NOTE 0021 | patient P0200 | 2025-12-05
+Patient Frederick Chowdhury reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 0392405147.
+---
+NOTE 0022 | patient P0054 | 2025-12-22
+Patient Shivani Guha reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 09782071518.
+---
+NOTE 0023 | patient P0091 | 2025-03-14
+Follow-up call scheduled with Hredhaan Char on 2339845461 to discuss lab results.
+---
+NOTE 0024 | patient P0364 | 2025-03-30
+Patient Hema Sanghvi reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 0674471639.
+---
+NOTE 0025 | patient P0048 | 2025-06-09
+Follow-up call scheduled with Amara Balakrishnan on +914455022961 to discuss lab results.
+---
+NOTE 0026 | patient P0467 | 2025-05-02
+Zayyan Prakash requested a copy of the prescription. Sent to nandini90@example.org. No further concerns.
+---
+NOTE 0027 | patient P0418 | 2025-03-06
+Follow-up call scheduled with Jairaj Vaidya on 0382872324 to discuss lab results.
+---
+NOTE 0028 | patient P0274 | 2025-07-22
+Saanvi Rama requested a copy of the prescription. Sent to rbandi@example.org. No further concerns.
+---
+NOTE 0029 | patient P0328 | 2025-12-14
+Patient complains of persistent headaches. Referred to Neurology. Family contact +913190924876.
+---
+NOTE 0030 | patient P0031 | 2025-03-07
+Patient Anita Tella reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 7719065940.
+---
+NOTE 0031 | patient P0390 | 2025-04-02
+Faras Dhillon requested a copy of the prescription. Sent to seshadrijeremiah@example.net. No further concerns.
+---
+NOTE 0032 | patient P0008 | 2025-01-07
+Patient Arya Sunder reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +918299737631.
+---
+NOTE 0033 | patient P0243 | 2025-11-10
+Arya Atwal requested a copy of the prescription. Sent to sahnichaitanya@example.org. No further concerns.
+---
+NOTE 0034 | patient P0265 | 2025-03-17
+Patient complains of persistent headaches. Referred to Neurology. Family contact +914671978897.
+---
+NOTE 0035 | patient P0247 | 2025-08-23
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0036 | patient P0254 | 2025-10-04
+Vritti Basak requested a copy of the prescription. Sent to urmi14@example.com. No further concerns.
+---
+NOTE 0037 | patient P0066 | 2025-01-30
+Ethan Seth came in for a routine check-up. Vitals normal. Results will be emailed to janakitrivedi@example.org.
+---
+NOTE 0038 | patient P0448 | 2025-01-27
+Patient Chatura Loyal reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 03504763928.
+---
+NOTE 0039 | patient P0089 | 2025-10-28
+Advika Sahni requested a copy of the prescription. Sent to vrinda77@example.org. No further concerns.
+---
+NOTE 0040 | patient P0305 | 2025-02-09
+Follow-up call scheduled with Vivaan Bahl on 08913824967 to discuss lab results.
+---
+NOTE 0041 | patient P0228 | 2025-04-15
+Patient Matthew Sekhon reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 02437280512.
+---
+NOTE 0042 | patient P0477 | 2025-11-14
+Follow-up call scheduled with Lopa Soni on 0555572773 to discuss lab results.
+---
+NOTE 0043 | patient P0229 | 2025-11-01
+Oliver Shetty came in for a routine check-up. Vitals normal. Results will be emailed to sarora@example.com.
+---
+NOTE 0044 | patient P0368 | 2025-03-11
+Patient complains of persistent headaches. Referred to Neurology. Family contact 07382023684.
+---
+NOTE 0045 | patient P0406 | 2025-07-27
+Follow-up call scheduled with Devika Setty on 2812356798 to discuss lab results.
+---
+NOTE 0046 | patient P0437 | 2025-02-18
+Yasti Trivedi came in for a routine check-up. Vitals normal. Results will be emailed to uyohannan@example.org.
+---
+NOTE 0047 | patient P0327 | 2025-10-30
+Patient complains of persistent headaches. Referred to Neurology. Family contact 07546926329.
+---
+NOTE 0048 | patient P0039 | 2025-06-29
+Anthony Randhawa came in for a routine check-up. Vitals normal. Results will be emailed to zashildevan@example.net.
+---
+NOTE 0049 | patient P0374 | 2025-08-03
+Patient Hitesh Nigam reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 1327972457.
+---
+NOTE 0050 | patient P0471 | 2025-10-23
+Nihal Rao came in for a routine check-up. Vitals normal. Results will be emailed to yashicarajagopalan@example.net.
+---
+NOTE 0051 | patient P0028 | 2025-05-24
+Vritti Chauhan came in for a routine check-up. Vitals normal. Results will be emailed to bhattacharyyanandini@example.com.
+---
+NOTE 0052 | patient P0271 | 2025-10-08
+Follow-up call scheduled with Rajata Sami on 0324204482 to discuss lab results.
+---
+NOTE 0053 | patient P0118 | 2025-03-11
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0054 | patient P0389 | 2025-03-01
+Patient complains of persistent headaches. Referred to Neurology. Family contact 08342016542.
+---
+NOTE 0055 | patient P0176 | 2025-07-27
+Mohini Oommen came in for a routine check-up. Vitals normal. Results will be emailed to piyengar@example.net.
+---
+NOTE 0056 | patient P0221 | 2025-12-29
+Follow-up call scheduled with Nathan Subramaniam on 01539669583 to discuss lab results.
+---
+NOTE 0057 | patient P0357 | 2025-03-14
+Girish Wadhwa requested a copy of the prescription. Sent to hemaniwali@example.net. No further concerns.
+---
+NOTE 0058 | patient P0374 | 2025-04-06
+Patient complains of persistent headaches. Referred to Neurology. Family contact 1327972457.
+---
+NOTE 0059 | patient P0444 | 2025-11-02
+Wakeeta Lall requested a copy of the prescription. Sent to anya78@example.net. No further concerns.
+---
+NOTE 0060 | patient P0025 | 2025-01-04
+Patient complains of persistent headaches. Referred to Neurology. Family contact 9453147379.
+---
+NOTE 0061 | patient P0284 | 2025-05-07
+Follow-up call scheduled with Mitesh Dara on 07649251583 to discuss lab results.
+---
+NOTE 0062 | patient P0499 | 2025-11-29
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0063 | patient P0087 | 2025-03-08
+Follow-up call scheduled with Samar Narayanan on 1751830469 to discuss lab results.
+---
+NOTE 0064 | patient P0136 | 2025-10-25
+Jatin Balasubramanian requested a copy of the prescription. Sent to aarnachana@example.com. No further concerns.
+---
+NOTE 0065 | patient P0090 | 2025-04-16
+Follow-up call scheduled with Chanakya Ahuja on 02312038750 to discuss lab results.
+---
+NOTE 0066 | patient P0066 | 2025-07-19
+Patient Ethan Seth reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +917155188442.
+---
+NOTE 0067 | patient P0344 | 2025-11-12
+Anay Parsa requested a copy of the prescription. Sent to uchaudhry@example.com. No further concerns.
+---
+NOTE 0068 | patient P0356 | 2025-01-09
+Yug Brahmbhatt came in for a routine check-up. Vitals normal. Results will be emailed to madhav34@example.org.
+---
+NOTE 0069 | patient P0258 | 2025-07-14
+Follow-up call scheduled with Jagat Kapadia on +912342321611 to discuss lab results.
+---
+NOTE 0070 | patient P0450 | 2025-07-15
+Follow-up call scheduled with Barkha Mitra on +913304166241 to discuss lab results.
+---
+NOTE 0071 | patient P0186 | 2025-12-14
+Follow-up call scheduled with Bhavani Wali on 06312241797 to discuss lab results.
+---
+NOTE 0072 | patient P0025 | 2025-01-23
+Patient Udyati Sarin reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 9453147379.
+---
+NOTE 0073 | patient P0347 | 2025-11-01
+Patient complains of persistent headaches. Referred to Neurology. Family contact 02207223959.
+---
+NOTE 0074 | patient P0131 | 2025-04-19
+Follow-up call scheduled with Matthew Chatterjee on +915869380686 to discuss lab results.
+---
+NOTE 0075 | patient P0335 | 2025-06-29
+Follow-up call scheduled with Ekanta Goswami on 00171302321 to discuss lab results.
+---
+NOTE 0076 | patient P0147 | 2025-04-06
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0077 | patient P0240 | 2025-06-26
+Follow-up call scheduled with Bhavani Kadakia on 04597010822 to discuss lab results.
+---
+NOTE 0078 | patient P0379 | 2025-03-10
+Lakshit Dalal came in for a routine check-up. Vitals normal. Results will be emailed to ayushmandin@example.com.
+---
+NOTE 0079 | patient P0446 | 2025-10-03
+Adya Rai came in for a routine check-up. Vitals normal. Results will be emailed to mramanathan@example.com.
+---
+NOTE 0080 | patient P0433 | 2025-02-12
+Patient Nicholas Raj reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 03204413845.
+---
+NOTE 0081 | patient P0058 | 2025-10-05
+Zashil Ben came in for a routine check-up. Vitals normal. Results will be emailed to jvarghese@example.com.
+---
+NOTE 0082 | patient P0484 | 2025-04-07
+Aarna Maharaj came in for a routine check-up. Vitals normal. Results will be emailed to damyanti29@example.net.
+---
+NOTE 0083 | patient P0079 | 2025-03-04
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0084 | patient P0230 | 2025-09-06
+Follow-up call scheduled with Gautami Madan on 01496739385 to discuss lab results.
+---
+NOTE 0085 | patient P0395 | 2025-08-24
+Abha Dutt requested a copy of the prescription. Sent to rajaaryan@example.net. No further concerns.
+---
+NOTE 0086 | patient P0315 | 2025-07-30
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0087 | patient P0375 | 2025-10-10
+Patient complains of persistent headaches. Referred to Neurology. Family contact +913662543617.
+---
+NOTE 0088 | patient P0350 | 2025-06-06
+Bishakha Dhillon requested a copy of the prescription. Sent to charishani@example.com. No further concerns.
+---
+NOTE 0089 | patient P0376 | 2025-07-15
+Patient Priya Wali reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 7859964862.
+---
+NOTE 0090 | patient P0231 | 2025-11-30
+Patient complains of persistent headaches. Referred to Neurology. Family contact +910910939111.
+---
+NOTE 0091 | patient P0462 | 2025-07-14
+Patient complains of persistent headaches. Referred to Neurology. Family contact 0660138241.
+---
+NOTE 0092 | patient P0392 | 2025-02-19
+Nicholas Sarin came in for a routine check-up. Vitals normal. Results will be emailed to fchawla@example.net.
+---
+NOTE 0093 | patient P0125 | 2025-11-09
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0094 | patient P0151 | 2025-01-15
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0095 | patient P0329 | 2025-03-22
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0096 | patient P0381 | 2025-01-29
+Krishna Dass came in for a routine check-up. Vitals normal. Results will be emailed to usood@example.net.
+---
+NOTE 0097 | patient P0251 | 2025-08-21
+Varenya Baria came in for a routine check-up. Vitals normal. Results will be emailed to christopher93@example.net.
+---
+NOTE 0098 | patient P0016 | 2025-05-23
+Hemani Murthy came in for a routine check-up. Vitals normal. Results will be emailed to janujasankar@example.org.
+---
+NOTE 0099 | patient P0445 | 2025-11-23
+Abhiram Korpal requested a copy of the prescription. Sent to karan31@example.net. No further concerns.
+---
+NOTE 0100 | patient P0276 | 2025-04-26
+Patient complains of persistent headaches. Referred to Neurology. Family contact +916526693008.
+---
+NOTE 0101 | patient P0351 | 2025-02-14
+Bahadurjit Dani came in for a routine check-up. Vitals normal. Results will be emailed to apillai@example.org.
+---
+NOTE 0102 | patient P0420 | 2025-08-23
+Patient Varsha Mann reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 01975466176.
+---
+NOTE 0103 | patient P0460 | 2025-12-18
+Patient complains of persistent headaches. Referred to Neurology. Family contact 3094515480.
+---
+NOTE 0104 | patient P0182 | 2025-06-10
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0105 | patient P0007 | 2025-05-29
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0106 | patient P0278 | 2025-05-27
+Patient Adweta Keer reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 7359710725.
+---
+NOTE 0107 | patient P0411 | 2025-04-27
+Patient Harish Modi reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 5775847457.
+---
+NOTE 0108 | patient P0311 | 2025-05-26
+Patient complains of persistent headaches. Referred to Neurology. Family contact +919036133254.
+---
+NOTE 0109 | patient P0493 | 2025-01-10
+Upma Batra came in for a routine check-up. Vitals normal. Results will be emailed to anya85@example.com.
+---
+NOTE 0110 | patient P0424 | 2025-05-03
+Patient Saksham Edwin reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 08319013020.
+---
+NOTE 0111 | patient P0131 | 2025-07-09
+Follow-up call scheduled with Matthew Chatterjee on +915869380686 to discuss lab results.
+---
+NOTE 0112 | patient P0366 | 2025-03-19
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0113 | patient P0100 | 2025-10-19
+Patient Henry Merchant reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 01125457387.
+---
+NOTE 0114 | patient P0198 | 2025-01-07
+Meera Divan requested a copy of the prescription. Sent to wde@example.org. No further concerns.
+---
+NOTE 0115 | patient P0406 | 2025-03-25
+Devika Setty came in for a routine check-up. Vitals normal. Results will be emailed to mugdhaguha@example.org.
+---
+NOTE 0116 | patient P0167 | 2025-06-19
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0117 | patient P0280 | 2025-10-29
+Dhriti Basu requested a copy of the prescription. Sent to ugala@example.net. No further concerns.
+---
+NOTE 0118 | patient P0425 | 2025-09-05
+Ekalinga Sarna came in for a routine check-up. Vitals normal. Results will be emailed to charanzachariah@example.com.
+---
+NOTE 0119 | patient P0137 | 2025-10-19
+Nimrat Varghese requested a copy of the prescription. Sent to pallavi65@example.com. No further concerns.
+---
+NOTE 0120 | patient P0458 | 2025-02-27
+Luke Gala came in for a routine check-up. Vitals normal. Results will be emailed to xiti13@example.net.
+---
+NOTE 0121 | patient P0170 | 2025-06-24
+Inaya Chaudhari came in for a routine check-up. Vitals normal. Results will be emailed to abdulamble@example.net.
+---
+NOTE 0122 | patient P0452 | 2025-12-03
+Follow-up call scheduled with Watika Ramesh on 08173906375 to discuss lab results.
+---
+NOTE 0123 | patient P0007 | 2025-08-18
+Patient Pallavi Kakar reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 3465787133.
+---
+NOTE 0124 | patient P0440 | 2025-11-04
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0125 | patient P0404 | 2025-10-22
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0126 | patient P0380 | 2025-10-18
+Patient Chandani Singhal reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 05704120092.
+---
+NOTE 0127 | patient P0264 | 2025-02-24
+Patient Unnati Jaggi reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 07784858800.
+---
+NOTE 0128 | patient P0367 | 2025-09-10
+Patient complains of persistent headaches. Referred to Neurology. Family contact 8255598953.
+---
+NOTE 0129 | patient P0226 | 2025-10-04
+Patient complains of persistent headaches. Referred to Neurology. Family contact 06320374767.
+---
+NOTE 0130 | patient P0259 | 2025-06-30
+Follow-up call scheduled with Advaith Char on +919393250124 to discuss lab results.
+---
+NOTE 0131 | patient P0264 | 2025-05-25
+Patient Unnati Jaggi reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 07784858800.
+---
+NOTE 0132 | patient P0432 | 2025-12-09
+Patient complains of persistent headaches. Referred to Neurology. Family contact +918509549305.
+---
+NOTE 0133 | patient P0177 | 2025-05-17
+Farhan Tailor came in for a routine check-up. Vitals normal. Results will be emailed to wgoswami@example.net.
+---
+NOTE 0134 | patient P0143 | 2025-06-30
+Follow-up call scheduled with Raghav Gala on 00332309821 to discuss lab results.
+---
+NOTE 0135 | patient P0131 | 2025-12-20
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0136 | patient P0490 | 2025-05-31
+Follow-up call scheduled with Dominic Sankaran on 4175823133 to discuss lab results.
+---
+NOTE 0137 | patient P0134 | 2025-12-11
+Follow-up call scheduled with Balvan Randhawa on 03074505444 to discuss lab results.
+---
+NOTE 0138 | patient P0219 | 2025-09-11
+Patient Praneel Sehgal reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 5453817921.
+---
+NOTE 0139 | patient P0423 | 2025-12-05
+Owen Rajagopalan requested a copy of the prescription. Sent to ghoshekani@example.org. No further concerns.
+---
+NOTE 0140 | patient P0108 | 2025-06-18
+Ekantika Mander requested a copy of the prescription. Sent to dashnakul@example.com. No further concerns.
+---
+NOTE 0141 | patient P0451 | 2025-01-31
+Follow-up call scheduled with Devika Naik on 08044731497 to discuss lab results.
+---
+NOTE 0142 | patient P0353 | 2025-08-21
+Patient Pranit Ahluwalia reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 7510293218.
+---
+NOTE 0143 | patient P0244 | 2025-04-25
+Warhi Khosla requested a copy of the prescription. Sent to kmody@example.net. No further concerns.
+---
+NOTE 0144 | patient P0318 | 2025-12-25
+Kashish Garg came in for a routine check-up. Vitals normal. Results will be emailed to eesha96@example.net.
+---
+NOTE 0145 | patient P0231 | 2025-07-16
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0146 | patient P0402 | 2025-03-06
+Warjas Bail requested a copy of the prescription. Sent to nazarethamol@example.org. No further concerns.
+---
+NOTE 0147 | patient P0055 | 2025-01-05
+Patient Charles Natt reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +915186449251.
+---
+NOTE 0148 | patient P0329 | 2025-02-09
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0149 | patient P0334 | 2025-02-26
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0150 | patient P0343 | 2025-10-17
+Follow-up call scheduled with Mohini Radhakrishnan on 0551076209 to discuss lab results.
+---
+NOTE 0151 | patient P0124 | 2025-10-04
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0152 | patient P0306 | 2025-08-07
+Patient Oliver Acharya reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +917494653984.
+---
+NOTE 0153 | patient P0076 | 2025-04-15
+Chameli Mani requested a copy of the prescription. Sent to wrana@example.org. No further concerns.
+---
+NOTE 0154 | patient P0234 | 2025-01-24
+Aarush Rajagopalan requested a copy of the prescription. Sent to harini17@example.com. No further concerns.
+---
+NOTE 0155 | patient P0263 | 2025-01-10
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0156 | patient P0131 | 2025-07-17
+Matthew Chatterjee requested a copy of the prescription. Sent to ekeer@example.com. No further concerns.
+---
+NOTE 0157 | patient P0377 | 2025-03-26
+Patient complains of persistent headaches. Referred to Neurology. Family contact 4215226557.
+---
+NOTE 0158 | patient P0412 | 2025-09-02
+Nirja Kannan requested a copy of the prescription. Sent to krishnachokshi@example.com. No further concerns.
+---
+NOTE 0159 | patient P0291 | 2025-07-22
+Karan Memon requested a copy of the prescription. Sent to oscariyengar@example.org. No further concerns.
+---
+NOTE 0160 | patient P0218 | 2025-05-25
+Yoshita Chaudry requested a copy of the prescription. Sent to mukhopadhyayhamsini@example.net. No further concerns.
+---
+NOTE 0161 | patient P0271 | 2025-01-10
+Rajata Sami requested a copy of the prescription. Sent to sunderanmol@example.org. No further concerns.
+---
+NOTE 0162 | patient P0398 | 2025-06-24
+Tarak Patla came in for a routine check-up. Vitals normal. Results will be emailed to georgepall@example.net.
+---
+NOTE 0163 | patient P0454 | 2025-06-06
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0164 | patient P0307 | 2025-05-10
+Patient Advika Sethi reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 03553795020.
+---
+NOTE 0165 | patient P0157 | 2025-11-07
+Follow-up call scheduled with Garima Patel on 03987801573 to discuss lab results.
+---
+NOTE 0166 | patient P0247 | 2025-08-27
+Brinda Seth requested a copy of the prescription. Sent to galaanya@example.org. No further concerns.
+---
+NOTE 0167 | patient P0360 | 2025-06-28
+Brijesh Sen came in for a routine check-up. Vitals normal. Results will be emailed to kraghavan@example.com.
+---
+NOTE 0168 | patient P0429 | 2025-05-15
+Patient complains of persistent headaches. Referred to Neurology. Family contact +911027240559.
+---
+NOTE 0169 | patient P0054 | 2025-08-30
+Follow-up call scheduled with Shivani Guha on 09782071518 to discuss lab results.
+---
+NOTE 0170 | patient P0430 | 2025-05-07
+Patient complains of persistent headaches. Referred to Neurology. Family contact 08438458810.
+---
+NOTE 0171 | patient P0349 | 2025-04-21
+Nathaniel Bains came in for a routine check-up. Vitals normal. Results will be emailed to robert86@example.org.
+---
+NOTE 0172 | patient P0130 | 2025-10-10
+Patient complains of persistent headaches. Referred to Neurology. Family contact 00891776808.
+---
+NOTE 0173 | patient P0120 | 2025-10-18
+Patient Tanveer Narang reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +911356804420.
+---
+NOTE 0174 | patient P0415 | 2025-08-08
+Patient Bina Kanda reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +917536661449.
+---
+NOTE 0175 | patient P0442 | 2025-07-16
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0176 | patient P0307 | 2025-01-27
+Advika Sethi requested a copy of the prescription. Sent to aagrawal@example.net. No further concerns.
+---
+NOTE 0177 | patient P0383 | 2025-03-01
+Patient complains of persistent headaches. Referred to Neurology. Family contact 08356521568.
+---
+NOTE 0178 | patient P0364 | 2025-12-29
+Follow-up call scheduled with Hema Sanghvi on 0674471639 to discuss lab results.
+---
+NOTE 0179 | patient P0090 | 2025-11-17
+Follow-up call scheduled with Chanakya Ahuja on 02312038750 to discuss lab results.
+---
+NOTE 0180 | patient P0068 | 2025-05-27
+Daksha Gala came in for a routine check-up. Vitals normal. Results will be emailed to chavviwallaexample.org.
+---
+NOTE 0181 | patient P0426 | 2025-05-09
+Zarna Tella requested a copy of the prescription. Sent to oviya43@example.com. No further concerns.
+---
+NOTE 0182 | patient P0333 | 2025-09-14
+Eesha Subramaniam came in for a routine check-up. Vitals normal. Results will be emailed to kaulansh@example.net.
+---
+NOTE 0183 | patient P0304 | 2025-10-05
+Patient complains of persistent headaches. Referred to Neurology. Family contact 06152654610.
+---
+NOTE 0184 | patient P0084 | 2025-06-20
+Arin Misra requested a copy of the prescription. Sent to isaiahbalay@example.net. No further concerns.
+---
+NOTE 0185 | patient P0121 | 2025-10-12
+Nandini Pradhan came in for a routine check-up. Vitals normal. Results will be emailed to narulajason@example.org.
+---
+NOTE 0186 | patient P0291 | 2025-10-08
+Patient Karan Memon reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 6657293417.
+---
+NOTE 0187 | patient P0078 | 2025-09-04
+Patient Bhavna Nagi reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 00193802620.
+---
+NOTE 0188 | patient P0331 | 2025-01-18
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0189 | patient P0282 | 2025-04-28
+Patient complains of persistent headaches. Referred to Neurology. Family contact 2613715041.
+---
+NOTE 0190 | patient P0016 | 2025-01-05
+Patient complains of persistent headaches. Referred to Neurology. Family contact 09816934060.
+---
+NOTE 0191 | patient P0472 | 2025-02-21
+Shravya Thakkar came in for a routine check-up. Vitals normal. Results will be emailed to abhimanyunazareth@example.net.
+---
+NOTE 0192 | patient P0484 | 2025-03-17
+Aarna Maharaj requested a copy of the prescription. Sent to damyanti29@example.net. No further concerns.
+---
+NOTE 0193 | patient P0108 | 2025-06-12
+Ekantika Mander came in for a routine check-up. Vitals normal. Results will be emailed to dashnakul@example.com.
+---
+NOTE 0194 | patient P0265 | 2025-08-10
+Vyanjana Sankar requested a copy of the prescription. Sent to gdugar@example.org. No further concerns.
+---
+NOTE 0195 | patient P0474 | 2025-03-17
+Patient Parth Chad reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 1227645793.
+---
+NOTE 0196 | patient P0365 | 2025-06-12
+Ranbir Dixit requested a copy of the prescription. Sent to gavinbehl@example.com. No further concerns.
+---
+NOTE 0197 | patient P0286 | 2025-11-07
+Chakradev Varghese came in for a routine check-up. Vitals normal. Results will be emailed to thakuramol@example.org.
+---
+NOTE 0198 | patient P0086 | 2025-11-17
+Champak Padmanabhan came in for a routine check-up. Vitals normal. Results will be emailed to okhosla@example.com.
+---
+NOTE 0199 | patient P0063 | 2025-12-09
+Patient Libni Nori reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +917758416169.
+---
+NOTE 0200 | patient P0418 | 2025-02-28
+Patient Jairaj Vaidya reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 0382872324.
+---
+NOTE 0201 | patient P0008 | 2025-06-15
+Arya Sunder came in for a routine check-up. Vitals normal. Results will be emailed to sankarirya@example.com.
+---
+NOTE 0202 | patient P0118 | 2025-08-01
+Girik Bassi came in for a routine check-up. Vitals normal. Results will be emailed to bhatiaradhika@example.net.
+---
+NOTE 0203 | patient P0456 | 2025-08-09
+Patient Devika Guha reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +911875109792.
+---
+NOTE 0204 | patient P0009 | 2025-04-10
+Patient Ranveer Yadav reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 02624731781.
+---
+NOTE 0205 | patient P0355 | 2025-12-22
+Falan Kumer requested a copy of the prescription. Sent to luthrareyansh@example.net. No further concerns.
+---
+NOTE 0206 | patient P0198 | 2025-03-23
+Patient complains of persistent headaches. Referred to Neurology. Family contact +915179086416.
+---
+NOTE 0207 | patient P0223 | 2025-01-01
+Patient complains of persistent headaches. Referred to Neurology. Family contact +914058008514.
+---
+NOTE 0208 | patient P0059 | 2025-01-26
+Patient Finn Prasad reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +910515220472.
+---
+NOTE 0209 | patient P0466 | 2025-09-17
+Patient Ekantika Cheema reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +910471372711.
+---
+NOTE 0210 | patient P0261 | 2025-06-28
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0211 | patient P0306 | 2025-11-12
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0212 | patient P0445 | 2025-12-16
+Abhiram Korpal requested a copy of the prescription. Sent to karan31@example.net. No further concerns.
+---
+NOTE 0213 | patient P0471 | 2025-05-14
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0214 | patient P0247 | 2025-08-28
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0215 | patient P0198 | 2025-10-10
+Patient Meera Divan reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +915179086416.
+---
+NOTE 0216 | patient P0006 | 2025-05-25
+Michael Prakash requested a copy of the prescription. Sent to dalbirkhosla@example.net. No further concerns.
+---
+NOTE 0217 | patient P0043 | 2025-11-27
+Follow-up call scheduled with Jason Sha on +913900532931 to discuss lab results.
+---
+NOTE 0218 | patient P0097 | 2025-07-02
+Follow-up call scheduled with Charita Nagi on 3752654793 to discuss lab results.
+---
+NOTE 0219 | patient P0197 | 2025-04-11
+Patient Farhan Bhalla reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 05661390604.
+---
+NOTE 0220 | patient P0148 | 2025-08-13
+Patient Udarsh Nigam reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 8916375628.
+---
+NOTE 0221 | patient P0470 | 2025-08-05
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0222 | patient P0121 | 2025-08-01
+Nandini Pradhan requested a copy of the prescription. Sent to narulajason@example.org. No further concerns.
+---
+NOTE 0223 | patient P0149 | 2025-12-12
+Follow-up call scheduled with Kritika Rau on +911779717751 to discuss lab results.
+---
+NOTE 0224 | patient P0333 | 2025-12-17
+Eesha Subramaniam came in for a routine check-up. Vitals normal. Results will be emailed to kaulansh@example.net.
+---
+NOTE 0225 | patient P0329 | 2025-11-13
+Patient Laban Narain reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 7771183727.
+---
+NOTE 0226 | patient P0302 | 2025-10-16
+Jatin Chada requested a copy of the prescription. Sent to walipranit@example.org. No further concerns.
+---
+NOTE 0227 | patient P0387 | 2025-05-09
+Patient Udant Rama reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 01577871121.
+---
+NOTE 0228 | patient P0403 | 2025-09-03
+Patient complains of persistent headaches. Referred to Neurology. Family contact 04771591030.
+---
+NOTE 0229 | patient P0142 | 2025-09-16
+Patient complains of persistent headaches. Referred to Neurology. Family contact +910033542168.
+---
+NOTE 0230 | patient P0401 | 2025-05-07
+Bhanumati Kala requested a copy of the prescription. Sent to rudra30@example.com. No further concerns.
+---
+NOTE 0231 | patient P0329 | 2025-07-24
+Laban Narain came in for a routine check-up. Vitals normal. Results will be emailed to neel20@example.net.
+---
+NOTE 0232 | patient P0100 | 2025-03-02
+Follow-up call scheduled with Henry Merchant on 01125457387 to discuss lab results.
+---
+NOTE 0233 | patient P0159 | 2025-09-17
+Patient complains of persistent headaches. Referred to Neurology. Family contact 08193466766.
+---
+NOTE 0234 | patient P0444 | 2025-09-22
+Wakeeta Lall requested a copy of the prescription. Sent to anya78@example.net. No further concerns.
+---
+NOTE 0235 | patient P0162 | 2025-05-08
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0236 | patient P0405 | 2025-07-17
+Patient Vasudha Kara reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +914415833117.
+---
+NOTE 0237 | patient P0018 | 2025-04-27
+Patient Girik Keer reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 4332003791.
+---
+NOTE 0238 | patient P0102 | 2025-07-13
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0239 | patient P0396 | 2025-10-09
+Patient Charan Maharaj reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +912091179112.
+---
+NOTE 0240 | patient P0235 | 2025-06-07
+Patient complains of persistent headaches. Referred to Neurology. Family contact 7320309376.
+---
+NOTE 0241 | patient P0469 | 2025-01-20
+Meera Kala came in for a routine check-up. Vitals normal. Results will be emailed to panini96@example.net.
+---
+NOTE 0242 | patient P0002 | 2025-12-26
+Follow-up call scheduled with Pahal Oak on 4412833372 to discuss lab results.
+---
+NOTE 0243 | patient P0419 | 2025-02-08
+Follow-up call scheduled with Urvi Bakshi on 7601467238 to discuss lab results.
+---
+NOTE 0244 | patient P0484 | 2025-09-28
+Follow-up call scheduled with Aarna Maharaj on 0228403595 to discuss lab results.
+---
+NOTE 0245 | patient P0488 | 2025-07-30
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0246 | patient P0302 | 2025-07-16
+Patient complains of persistent headaches. Referred to Neurology. Family contact +919890983780.
+---
+NOTE 0247 | patient P0225 | 2025-05-21
+Patient Isha Kara reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +916909738468.
+---
+NOTE 0248 | patient P0170 | 2025-06-10
+Patient Inaya Chaudhari reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 02473149864.
+---
+NOTE 0249 | patient P0463 | 2025-10-16
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0250 | patient P0024 | 2025-06-05
+Patient complains of persistent headaches. Referred to Neurology. Family contact +914919058651.
+---
+NOTE 0251 | patient P0222 | 2025-06-12
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0252 | patient P0200 | 2025-08-09
+Patient complains of persistent headaches. Referred to Neurology. Family contact 0392405147.
+---
+NOTE 0253 | patient P0138 | 2025-05-09
+Patient Barkha Misra reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 1715454443.
+---
+NOTE 0254 | patient P0038 | 2025-04-27
+Patient Luke Kata reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 04740748217.
+---
+NOTE 0255 | patient P0464 | 2025-02-01
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0256 | patient P0202 | 2025-04-05
+Follow-up call scheduled with Xiti Shankar on 0038457620 to discuss lab results.
+---
+NOTE 0257 | patient P0154 | 2025-03-05
+Patient Amara Dyal reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 04204380571.
+---
+NOTE 0258 | patient P0363 | 2025-08-30
+Patient Banjeet Deol reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 06502374167.
+---
+NOTE 0259 | patient P0361 | 2025-07-06
+Meera Kalla came in for a routine check-up. Vitals normal. Results will be emailed to chanchal51@example.org.
+---
+NOTE 0260 | patient P0145 | 2025-12-27
+Patient Ishita Rout reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 02087375300.
+---
+NOTE 0261 | patient P0414 | 2025-09-15
+Patient complains of persistent headaches. Referred to Neurology. Family contact +914910740650.
+---
+NOTE 0262 | patient P0278 | 2025-01-26
+Follow-up call scheduled with Adweta Keer on 7359710725 to discuss lab results.
+---
+NOTE 0263 | patient P0052 | 2025-10-28
+Patient complains of persistent headaches. Referred to Neurology. Family contact 1883552312.
+---
+NOTE 0264 | patient P0315 | 2025-02-15
+Abhiram Vasa requested a copy of the prescription. Sent to ekapadom@example.org. No further concerns.
+---
+NOTE 0265 | patient P0138 | 2025-04-30
+Barkha Misra requested a copy of the prescription. Sent to zansikhosla@example.org. No further concerns.
+---
+NOTE 0266 | patient P0241 | 2025-04-02
+Patient Imaran Nanda reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +911363631797.
+---
+NOTE 0267 | patient P0268 | 2025-07-08
+Ojas Mistry requested a copy of the prescription. Sent to nkara@example.net. No further concerns.
+---
+NOTE 0268 | patient P0008 | 2025-12-08
+Follow-up call scheduled with Arya Sunder on +918299737631 to discuss lab results.
+---
+NOTE 0269 | patient P0396 | 2025-07-11
+Charan Maharaj requested a copy of the prescription. Sent to adweta21@example.org. No further concerns.
+---
+NOTE 0270 | patient P0390 | 2025-12-27
+Faras Dhillon came in for a routine check-up. Vitals normal. Results will be emailed to seshadrijeremiah@example.net.
+---
+NOTE 0271 | patient P0221 | 2025-06-03
+Patient complains of persistent headaches. Referred to Neurology. Family contact 01539669583.
+---
+NOTE 0272 | patient P0281 | 2025-08-21
+Abha Gade came in for a routine check-up. Vitals normal. Results will be emailed to uchowdhury@example.org.
+---
+NOTE 0273 | patient P0151 | 2025-05-08
+Nimrat Chhabra requested a copy of the prescription. Sent to obatra@example.net. No further concerns.
+---
+NOTE 0274 | patient P0073 | 2025-08-19
+Patient complains of persistent headaches. Referred to Neurology. Family contact 08000257872.
+---
+NOTE 0275 | patient P0274 | 2025-05-27
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0276 | patient P0291 | 2025-11-28
+Karan Memon requested a copy of the prescription. Sent to oscariyengar@example.org. No further concerns.
+---
+NOTE 0277 | patient P0319 | 2025-02-02
+Patient complains of persistent headaches. Referred to Neurology. Family contact 9731791286.
+---
+NOTE 0278 | patient P0082 | 2025-02-09
+Patient complains of persistent headaches. Referred to Neurology. Family contact 01397187072.
+---
+NOTE 0279 | patient P0311 | 2025-02-01
+Patient complains of persistent headaches. Referred to Neurology. Family contact +919036133254.
+---
+NOTE 0280 | patient P0402 | 2025-02-01
+Patient Warjas Bail reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 00907426088.
+---
+NOTE 0281 | patient P0271 | 2025-11-06
+Rajata Sami came in for a routine check-up. Vitals normal. Results will be emailed to sunderanmol@example.org.
+---
+NOTE 0282 | patient P0277 | 2025-10-14
+Patient complains of persistent headaches. Referred to Neurology. Family contact 8677133344.
+---
+NOTE 0283 | patient P0286 | 2025-01-04
+Chakradev Varghese requested a copy of the prescription. Sent to thakuramol@example.org. No further concerns.
+---
+NOTE 0284 | patient P0267 | 2025-02-28
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0285 | patient P0290 | 2025-07-29
+Patient Darsh Wable reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +916958146717.
+---
+NOTE 0286 | patient P0242 | 2025-06-16
+Gautami Datta requested a copy of the prescription. Sent to chakrikadugar@example.net. No further concerns.
+---
+NOTE 0287 | patient P0350 | 2025-07-11
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0288 | patient P0329 | 2025-12-15
+Patient complains of persistent headaches. Referred to Neurology. Family contact 7771183727.
+---
+NOTE 0289 | patient P0401 | 2025-02-05
+Bhanumati Kala requested a copy of the prescription. Sent to rudra30@example.com. No further concerns.
+---
+NOTE 0290 | patient P0038 | 2025-12-29
+Follow-up call scheduled with Luke Kata on 04740748217 to discuss lab results.
+---
+NOTE 0291 | patient P0016 | 2025-11-05
+Follow-up call scheduled with Hemani Murthy on 09816934060 to discuss lab results.
+---
+NOTE 0292 | patient P0412 | 2025-11-10
+Nirja Kannan requested a copy of the prescription. Sent to krishnachokshi@example.com. No further concerns.
+---
+NOTE 0293 | patient P0220 | 2025-09-28
+Sudiksha Sura came in for a routine check-up. Vitals normal. Results will be emailed to yashodachauhan@example.com.
+---
+NOTE 0294 | patient P0186 | 2025-09-09
+Patient complains of persistent headaches. Referred to Neurology. Family contact 06312241797.
+---
+NOTE 0295 | patient P0433 | 2025-02-28
+Patient Nicholas Raj reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: 03204413845.
+---
+NOTE 0296 | patient P0292 | 2025-01-20
+Patient complains of persistent headaches. Referred to Neurology. Family contact +918015619318.
+---
+NOTE 0297 | patient P0460 | 2025-01-01
+Patient complains of persistent headaches. Referred to Neurology. Family contact 3094515480.
+---
+NOTE 0298 | patient P0012 | 2025-07-02
+Mild fever and cough. Prescribed rest and fluids. Review in one week.
+---
+NOTE 0299 | patient P0305 | 2025-03-10
+Vivaan Bahl came in for a routine check-up. Vitals normal. Results will be emailed to tellasamarexample.org.
+---
+NOTE 0300 | patient P0065 | 2025-01-13
+Patient Kamya Sawhney reported chest discomfort for 3 days. Advised ECG and follow-up. Contact: +919285654310.
