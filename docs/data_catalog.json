@@ -1,0 +1,648 @@
+{
+  "generated_at": "2026-11-28T20:57:42",
+  "datasets": {
+    "patients": {
+      "rows": 495,
+      "locations": [
+        "data/curated/patients.parquet",
+        "mongodb: healthcare.patients"
+      ],
+      "removed_columns": [
+        "full_name",
+        "patient_id",
+        "insurance_id",
+        "phone",
+        "email",
+        "date_of_birth"
+      ],
+      "columns": [
+        {
+          "column": "patient_key",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 495,
+          "examples": [
+            "96cb8b495c9cc67f",
+            "bcf3c72a5542c351",
+            "6a1bbe572ce4e8b5"
+          ],
+          "pii_class": "DIRECT_IDENTIFIER",
+          "pii_type": "INTERNAL_ID",
+          "derived_from": "patient_id",
+          "protection": "pseudonymised (salted SHA-256)"
+        },
+        {
+          "column": "gender",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 2,
+          "examples": [
+            "M",
+            "F"
+          ],
+          "pii_class": "QUASI_IDENTIFIER",
+          "pii_type": "GENDER",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "city",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 246,
+          "examples": [
+            "Kishanganj",
+            "Vijayawada",
+            "Nadiad"
+          ],
+          "pii_class": "QUASI_IDENTIFIER",
+          "pii_type": "LOCATION",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "blood_group",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 8,
+          "examples": [
+            "A+",
+            "B-",
+            "A-"
+          ],
+          "pii_class": "SENSITIVE_HEALTH",
+          "pii_type": "HEALTH_DATA",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "_source_file",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 1,
+          "examples": [
+            "patients.csv"
+          ],
+          "pii_class": "PIPELINE_METADATA",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "dq_warnings",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 3,
+          "examples": [
+            "",
+            "missing phone",
+            "invalid email removed"
+          ],
+          "pii_class": "PIPELINE_METADATA",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "age",
+          "dtype": "Int64",
+          "null_pct": 0.0,
+          "distinct": 90,
+          "examples": [
+            "3",
+            "90",
+            "84"
+          ],
+          "pii_class": "QUASI_IDENTIFIER",
+          "pii_type": "AGE",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "age_group",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 4,
+          "examples": [
+            "0-17",
+            "60+",
+            "18-39"
+          ],
+          "pii_class": "QUASI_IDENTIFIER",
+          "pii_type": "AGE",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "insurance_key",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 495,
+          "examples": [
+            "58b34cb45b7924bc",
+            "debad2e93d696bde",
+            "474a04ed7608c6d7"
+          ],
+          "pii_class": "DIRECT_IDENTIFIER",
+          "pii_type": "INSURANCE_ID",
+          "derived_from": "insurance_id",
+          "protection": "pseudonymised (salted SHA-256)"
+        },
+        {
+          "column": "phone_masked",
+          "dtype": "object",
+          "null_pct": 4.0,
+          "distinct": 466,
+          "examples": [
+            "+91XXXXXX6001",
+            "+91XXXXXX5534",
+            "+91XXXXXX7242"
+          ],
+          "pii_class": "DIRECT_IDENTIFIER",
+          "pii_type": "PHONE",
+          "derived_from": "phone",
+          "protection": "masked (last 4 digits kept)"
+        },
+        {
+          "column": "email_masked",
+          "dtype": "object",
+          "null_pct": 3.0,
+          "distinct": 77,
+          "examples": [
+            "v****@example.net",
+            "c****@example.org",
+            "g****@example.org"
+          ],
+          "pii_class": "DIRECT_IDENTIFIER",
+          "pii_type": "EMAIL",
+          "derived_from": "email",
+          "protection": "masked (first letter + domain kept)"
+        },
+        {
+          "column": "birth_year",
+          "dtype": "Int64",
+          "null_pct": 0.0,
+          "distinct": 90,
+          "examples": [
+            "2022",
+            "1935",
+            "1941"
+          ],
+          "pii_class": "QUASI_IDENTIFIER",
+          "pii_type": "DATE_OF_BIRTH",
+          "derived_from": "date_of_birth",
+          "protection": "generalised (year only)"
+        }
+      ]
+    },
+    "appointments": {
+      "rows": 1461,
+      "locations": [
+        "data/curated/appointments.parquet",
+        "mongodb: healthcare.patients.appointments"
+      ],
+      "removed_columns": [
+        "patient_id"
+      ],
+      "columns": [
+        {
+          "column": "patient_key",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 473,
+          "examples": [
+            "20ef9cd56b4b069e",
+            "2ac4d206d159ac72",
+            "c8e06734a420845a"
+          ],
+          "pii_class": "DIRECT_IDENTIFIER",
+          "pii_type": "INTERNAL_ID",
+          "derived_from": "patient_id",
+          "protection": "pseudonymised (salted SHA-256)"
+        },
+        {
+          "column": "appointment_id",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 1461,
+          "examples": [
+            "A00001",
+            "A00002",
+            "A00003"
+          ],
+          "pii_class": "NON_PII",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "scheduled_at",
+          "dtype": "datetime64[ns]",
+          "null_pct": 0.0,
+          "distinct": 1461,
+          "examples": [
+            "2025-01-06 19:14:11",
+            "2025-05-16 09:48:23",
+            "2025-12-15 10:24:17"
+          ],
+          "pii_class": "NON_PII",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "status",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 3,
+          "examples": [
+            "completed",
+            "cancelled",
+            "no-show"
+          ],
+          "pii_class": "NON_PII",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "doctor_doctor_id",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 12,
+          "examples": [
+            "D009",
+            "D012",
+            "D006"
+          ],
+          "pii_class": "NON_PII",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "doctor_name",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 12,
+          "examples": [
+            "Dr. Ayush Singhal",
+            "Dr. Nakul Chaudhry",
+            "Dr. Samar Mohan"
+          ],
+          "pii_class": "NON_PII",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "doctor_department",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 5,
+          "examples": [
+            "Paediatrics",
+            "Cardiology",
+            "Orthopaedics"
+          ],
+          "pii_class": "NON_PII",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "vitals_bp_systolic",
+          "dtype": "Int64",
+          "null_pct": 43.7,
+          "distinct": 81,
+          "examples": [
+            "166",
+            "168",
+            "174"
+          ],
+          "pii_class": "SENSITIVE_HEALTH",
+          "pii_type": "HEALTH_DATA",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "vitals_bp_diastolic",
+          "dtype": "Int64",
+          "null_pct": 43.7,
+          "distinct": 51,
+          "examples": [
+            "102",
+            "87",
+            "89"
+          ],
+          "pii_class": "SENSITIVE_HEALTH",
+          "pii_type": "HEALTH_DATA",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "vitals_pulse",
+          "dtype": "Int64",
+          "null_pct": 43.7,
+          "distinct": 66,
+          "examples": [
+            "100",
+            "106",
+            "101"
+          ],
+          "pii_class": "SENSITIVE_HEALTH",
+          "pii_type": "HEALTH_DATA",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "_source_file",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 1,
+          "examples": [
+            "appointments.json"
+          ],
+          "pii_class": "PIPELINE_METADATA",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "dq_warnings",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 2,
+          "examples": [
+            "",
+            "completed visit without vitals"
+          ],
+          "pii_class": "PIPELINE_METADATA",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "bp_category",
+          "dtype": "object",
+          "null_pct": 43.7,
+          "distinct": 3,
+          "examples": [
+            "High",
+            "Normal",
+            "Elevated"
+          ],
+          "pii_class": "SENSITIVE_HEALTH",
+          "pii_type": "HEALTH_DATA",
+          "derived_from": "",
+          "protection": "none"
+        }
+      ]
+    },
+    "lab_results": {
+      "rows": 1931,
+      "locations": [
+        "data/curated/lab_results.parquet",
+        "mongodb: healthcare.patients.lab_results"
+      ],
+      "removed_columns": [
+        "patient_id"
+      ],
+      "columns": [
+        {
+          "column": "patient_key",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 485,
+          "examples": [
+            "8753e25699fe7701",
+            "f8c17b9557df7154",
+            "b817c51167364dde"
+          ],
+          "pii_class": "DIRECT_IDENTIFIER",
+          "pii_type": "INTERNAL_ID",
+          "derived_from": "patient_id",
+          "protection": "pseudonymised (salted SHA-256)"
+        },
+        {
+          "column": "result_id",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 1931,
+          "examples": [
+            "L00001",
+            "L00002",
+            "L00003"
+          ],
+          "pii_class": "NON_PII",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "test_name",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 5,
+          "examples": [
+            "Creatinine",
+            "Total Cholesterol",
+            "TSH"
+          ],
+          "pii_class": "SENSITIVE_HEALTH",
+          "pii_type": "HEALTH_DATA",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "value",
+          "dtype": "float64",
+          "null_pct": 0.0,
+          "distinct": 848,
+          "examples": [
+            "1.0",
+            "118.3",
+            "4.5"
+          ],
+          "pii_class": "SENSITIVE_HEALTH",
+          "pii_type": "HEALTH_DATA",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "unit",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 3,
+          "examples": [
+            "mg/dL",
+            "mIU/L",
+            "g/dL"
+          ],
+          "pii_class": "NON_PII",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "ref_low",
+          "dtype": "float64",
+          "null_pct": 0.0,
+          "distinct": 5,
+          "examples": [
+            "0.6",
+            "125.0",
+            "0.4"
+          ],
+          "pii_class": "SENSITIVE_HEALTH",
+          "pii_type": "HEALTH_DATA",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "ref_high",
+          "dtype": "float64",
+          "null_pct": 0.0,
+          "distinct": 5,
+          "examples": [
+            "1.3",
+            "200.0",
+            "4.0"
+          ],
+          "pii_class": "SENSITIVE_HEALTH",
+          "pii_type": "HEALTH_DATA",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "collected_on",
+          "dtype": "datetime64[ns]",
+          "null_pct": 0.0,
+          "distinct": 363,
+          "examples": [
+            "2025-11-28",
+            "2025-02-04",
+            "2025-05-02"
+          ],
+          "pii_class": "NON_PII",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "_source_file",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 1,
+          "examples": [
+            "lab_results.xml"
+          ],
+          "pii_class": "PIPELINE_METADATA",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "result_flag",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 3,
+          "examples": [
+            "NORMAL",
+            "LOW",
+            "HIGH"
+          ],
+          "pii_class": "SENSITIVE_HEALTH",
+          "pii_type": "HEALTH_DATA",
+          "derived_from": "",
+          "protection": "none"
+        }
+      ]
+    },
+    "notes": {
+      "rows": 292,
+      "locations": [
+        "data/curated/notes.parquet",
+        "mongodb: healthcare.patients.notes"
+      ],
+      "removed_columns": [
+        "patient_id"
+      ],
+      "columns": [
+        {
+          "column": "patient_key",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 223,
+          "examples": [
+            "08631df1270b82bb",
+            "24c651042ddaca5d",
+            "fe346b539d49dea9"
+          ],
+          "pii_class": "DIRECT_IDENTIFIER",
+          "pii_type": "INTERNAL_ID",
+          "derived_from": "patient_id",
+          "protection": "pseudonymised (salted SHA-256)"
+        },
+        {
+          "column": "note_id",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 292,
+          "examples": [
+            "N0001",
+            "N0002",
+            "N0003"
+          ],
+          "pii_class": "NON_PII",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "note_date",
+          "dtype": "datetime64[ns]",
+          "null_pct": 0.0,
+          "distinct": 201,
+          "examples": [
+            "2025-10-02",
+            "2025-12-22",
+            "2025-03-03"
+          ],
+          "pii_class": "NON_PII",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        },
+        {
+          "column": "note_text",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 6,
+          "examples": [
+            "Mild fever and cough. Prescribed rest...",
+            "Patient [NAME] reported chest discomf...",
+            "Patient complains of persistent heada..."
+          ],
+          "pii_class": "DIRECT_IDENTIFIER",
+          "pii_type": "PII_IN_FREE_TEXT",
+          "derived_from": "",
+          "protection": "redacted ([NAME] / [EMAIL] / [PHONE])"
+        },
+        {
+          "column": "_source_file",
+          "dtype": "object",
+          "null_pct": 0.0,
+          "distinct": 1,
+          "examples": [
+            "doctor_notes.txt"
+          ],
+          "pii_class": "PIPELINE_METADATA",
+          "pii_type": "",
+          "derived_from": "",
+          "protection": "none"
+        }
+      ]
+    }
+  }
+}

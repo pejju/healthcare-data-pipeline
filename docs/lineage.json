@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-11-28T20:57:42",
+  "flows": {
+    "patients": {
+      "source": "data/raw/patients.csv",
+      "stages": [
+        {
+          "stage": "extract",
+          "module": "src/extract.py",
+          "rows_out": 520
+        },
+        {
+          "stage": "validate",
+          "module": "src/validate.py",
+          "rows_out": 515,
+          "rows_rejected": 5,
+          "rejected_file": "data/rejected/patients_rejected.csv"
+        },
+        {
+          "stage": "transform",
+          "module": "src/transform.py",
+          "rows_out": 495,
+          "rows_removed_as_duplicates": 20
+        },
+        {
+          "stage": "protect_pii",
+          "module": "src/pii.py",
+          "rows_out": 495
+        },
+        {
+          "stage": "load",
+          "module": "src/load.py",
+          "rows_out": 495
+        }
+      ],
+      "outputs": [
+        "data/curated/patients.parquet",
+        "mongodb: healthcare.patients"
+      ],
+      "reconciles": true
+    },
+    "appointments": {
+      "source": "data/raw/appointments.json",
+      "stages": [
+        {
+          "stage": "extract",
+          "module": "src/extract.py",
+          "rows_out": 1500
+        },
+        {
+          "stage": "validate",
+          "module": "src/validate.py",
+          "rows_out": 1461,
+          "rows_rejected": 39,
+          "rejected_file": "data/rejected/appointments_rejected.csv"
+        },
+        {
+          "stage": "transform",
+          "module": "src/transform.py",
+          "rows_out": 1461,
+          "rows_removed_as_duplicates": 0
+        },
+        {
+          "stage": "protect_pii",
+          "module": "src/pii.py",
+          "rows_out": 1461
+        },
+        {
+          "stage": "load",
+          "module": "src/load.py",
+          "rows_out": 1461
+        }
+      ],
+      "outputs": [
+        "data/curated/appointments.parquet",
+        "mongodb: healthcare.patients.appointments"
+      ],
+      "reconciles": true
+    },
+    "lab_results": {
+      "source": "data/raw/lab_results.xml",
+      "stages": [
+        {
+          "stage": "extract",
+          "module": "src/extract.py",
+          "rows_out": 2000
+        },
+        {
+          "stage": "validate",
+          "module": "src/validate.py",
+          "rows_out": 1931,
+          "rows_rejected": 69,
+          "rejected_file": "data/rejected/lab_results_rejected.csv"
+        },
+        {
+          "stage": "transform",
+          "module": "src/transform.py",
+          "rows_out": 1931,
+          "rows_removed_as_duplicates": 0
+        },
+        {
+          "stage": "protect_pii",
+          "module": "src/pii.py",
+          "rows_out": 1931
+        },
+        {
+          "stage": "load",
+          "module": "src/load.py",
+          "rows_out": 1931
+        }
+      ],
+      "outputs": [
+        "data/curated/lab_results.parquet",
+        "mongodb: healthcare.patients.lab_results"
+      ],
+      "reconciles": true
+    },
+    "notes": {
+      "source": "data/raw/doctor_notes.txt",
+      "stages": [
+        {
+          "stage": "extract",
+          "module": "src/extract.py",
+          "rows_out": 300
+        },
+        {
+          "stage": "validate",
+          "module": "src/validate.py",
+          "rows_out": 292,
+          "rows_rejected": 8,
+          "rejected_file": "data/rejected/notes_rejected.csv"
+        },
+        {
+          "stage": "transform",
+          "module": "src/transform.py",
+          "rows_out": 292,
+          "rows_removed_as_duplicates": 0
+        },
+        {
+          "stage": "protect_pii",
+          "module": "src/pii.py",
+          "rows_out": 292
+        },
+        {
+          "stage": "load",
+          "module": "src/load.py",
+          "rows_out": 292
+        }
+      ],
+      "outputs": [
+        "data/curated/notes.parquet",
+        "mongodb: healthcare.patients.notes"
+      ],
+      "reconciles": true
+    }
+  }
+}
